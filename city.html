@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+</head>
+<style>
+    body
+    {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: aqua;
+    }
+.main
+{
+    width: 400px;
+    height: 400px;
+    background-color: tomato;
+   text-align: center;  
+   border-radius: 20px;
+}
+input
+{
+    margin-top: 30px;
+    padding: 10px;
+
+}
+#Onbutton
+{
+    padding: 10px;
+}
+h3,h6,p
+{
+    font-size: 20px;
+}
+</style>
+<body>
+ <div class="main">
+
+ 
+    <input 
+      type="text" 
+      id="input" 
+      placeholder="Enter your city" 
+      required
+    />
+
+    <button id="Onbutton">Search</button>
+
+    <h3 id="city-name">City Name</h3>
+    <h6 id="city-time">Local Time</h6>
+    <p id="city-temp">Temperature</p>
+
+    <script src="./city.js"></script>
+    </div>
+</body>
+</html>
